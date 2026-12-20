@@ -2,10 +2,10 @@
 # https://github.com/aiman2039/terminator by the release workflow (or
 # `cargo xtask package-manifests`). Edit the template, not this file.
 cask "terminator-workspace" do
-  version "0.227.0"
-  sha256 "fd6c9f82ab7f32eeccc8f361d67940df76cf38ba071948c0c882e4edb141f8e5"
+  version "0.228.0"
+  sha256 "f3e62e62157eb11aba18753bd943580799beebde45a60a0e13e9508f1813ee36"
 
-  url "https://github.com/aiman2039/terminator/releases/download/v0.227.0/terminator-v0.227.0-macos.dmg"
+  url "https://github.com/aiman2039/terminator/releases/download/v0.228.0/terminator-v0.228.0-macos.dmg"
   name "Terminator"
   desc "Native terminal workspace with persistent sessions and agent hooks"
   homepage "https://github.com/aiman2039/terminator"
